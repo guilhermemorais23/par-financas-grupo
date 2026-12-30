@@ -12,6 +12,13 @@ Finanças em grupo (casal, família, amigos): cada pessoa vê o próprio saldo e
 
 O frontend só conversa com o backend, pelo endereço da variável `VITE_API_URL` (lida em `frontend/src/api/client.ts`). O backend é dividido em módulos (`backend/src/modules/`), e cada um explica o que faz no topo do seu `*.routes.ts`. O mapa de todos os endereços `/api/...` fica em `backend/src/app.ts`.
 
+## Decisões técnicas
+
+- Finanças compartilhadas com saldos individuais e do grupo, para cada pessoa enxergar o próprio saldo e o total compartilhado.
+- Contas, cartões, metas e orçamento reunidos no mesmo app.
+- Stack React, TypeScript, Node.js e Firebase.
+- App no ar, com usuários ativos: https://par-projeto.web.app
+
 ## Onde ler mais
 
 - [CONTRIBUTING.md](CONTRIBUTING.md): rodar no seu PC, testes, branches e commits
